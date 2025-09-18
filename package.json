@@ -1,0 +1,31 @@
+{
+  "name": "colabra-synth",
+  "version": "0.1.0",
+  "description": "CLI to generate synthetic, realistic M&A data rooms using the Vercel AI SDK + OpenAI.",
+  "type": "module",
+  "bin": {
+    "colabra-synth": "src/cli.mjs"
+  },
+  "scripts": {
+    "start": "node src/cli.mjs",
+    "generate": "node src/cli.mjs",
+    "synth": "node src/cli.mjs",
+    "demo": "node src/cli.mjs 50 --desc 'Sample mid-market SaaS, US/EU' --out data-room-demo --preset comprehensive --verbose"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@^9",
+  "dependencies": {
+    "@ai-sdk/openai": "latest",
+    "ai": "latest",
+    "cli-progress": "^3.12.0",
+    "consola": "^3.2.3",
+    "docx": "^8.1.0",
+    "dotenv": "^16.4.5",
+    "ora": "^8.0.1",
+    "pdfkit": "^0.15.0",
+    "p-limit": "^5.0.0",
+    "yargs": "^17.7.2"
+  }
+}
